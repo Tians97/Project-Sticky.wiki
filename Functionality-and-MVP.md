@@ -9,21 +9,14 @@
 * Project will have description and deadline
 
 ## 3. Task
-* User could create many task under project
+* User could create many tasks under project
 * User could edit and delete task
 * Task will have a description, a deadline, and a priority
-* User can leave comment under each task
+* User can leave comments under each task
 
-## 4. Commenting on stories(2 days)
-* user could comment on journals
-* user could comment on other user's comment
+## 4. Progress Bar
+* Each Project will have a progress bar
+* The progress bar will change color due to the progress of project, the color 
 
-## 5. Topics/categories(2 days)
-* Story will have a category or many categories
-* Using categories tabs can find all the stories belong to this category
 
-## 6. Likes(1 day)
-* user could likes the story
-* user can find their liked story in their account profile
-
-## 7. Production README(1 day)
+## 7. Production README
